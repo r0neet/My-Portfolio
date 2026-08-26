@@ -232,23 +232,36 @@ const HomePage = () => {
       </section>
 
       {/* Resume Badge Section */}
-      <section className="py-8 bg-black">
-        <div className="flex h-[10rem] w-full items-center justify-center">
-          <a href="/Resume%20(2).pdf" download className="cursor-pointer transform hover:scale-105 transition-transform duration-300">
-            <ImagesBadge
-              text="here is my resume!"
-              folderSize={{ width: 64, height: 48 }}
-              teaserImageSize={{ width: 40, height: 28 }}
-              hoverImageSize={{ width: 96, height: 64 }}
-              hoverTranslateY={-60}
-              hoverSpread={35}
-              images={[
-                "https://assets.aceternity.com/pro/agenforce-1.webp",
-                "https://assets.aceternity.com/pro/agenforce-2.webp",
-                "https://assets.aceternity.com/pro/agenforce-3.webp",
-              ]}
-            />
-          </a>
+      <section className="py-12 bg-black px-6 md:px-12 lg:px-24">
+        <div className="flex flex-col items-start w-full max-w-4xl mx-auto">
+          {/* Badge at the top left */}
+          <div className="mb-8">
+            <a href="/Roneet_Bala_Resume.pdf" download className="inline-block cursor-pointer transform hover:scale-105 transition-transform duration-300">
+              <ImagesBadge
+                text="here is my resume!"
+                folderSize={{ width: 64, height: 48 }}
+                teaserImageSize={{ width: 40, height: 28 }}
+                hoverImageSize={{ width: 96, height: 64 }}
+                hoverTranslateY={-60}
+                hoverSpread={35}
+                images={[
+                  "https://assets.aceternity.com/pro/agenforce-1.webp",
+                  "https://assets.aceternity.com/pro/agenforce-2.webp",
+                  "https://assets.aceternity.com/pro/agenforce-3.webp",
+                ]}
+              />
+            </a>
+          </div>
+
+          {/* Context below the badge */}
+          <div className="text-zinc-300 font-serif space-y-5 text-lg md:text-xl leading-relaxed max-w-2xl border-l-4 border-zinc-700 pl-6 py-2">
+            <p className="italic">
+              Ah, the resume. The mythical one-pager that attempts to distill years of caffeine-fueled coding, late-night debugging, and triumphant deployments into a few bullet points. 
+            </p>
+            <p>
+              Inside this delightfully yellow folder lies a carefully curated list of my finest professional achievements. Feel free to download, scrutinize, and marvel at my journey. And if you happen to spot a typo... just know it's a highly sophisticated, avant-garde design choice.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -287,23 +300,46 @@ const HomePage = () => {
             {[...Array(2)].map((_, i) => (
               <div key={i} className="flex gap-8 px-4">
                 {[
-                  "Can Make Good Jokes", "A good Scuba-Diver (80meter)", "Self-Motivated",
-                  "Creative and Attentive", "Can do great", "Code stitching",
-                  "Communication is my weapon", "Strong interpersonal skills", 
-                  "Proactive in almost everything", "Prompting expert"
-                ].map((skill, index) => (
+                  { name: "Swift", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" },
+                  { name: "SwiftUI", icon: "https://developer.apple.com/assets/elements/icons/swiftui/swiftui-96x96_2x.png" },
+                  { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
+                  { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
+                  { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
+                  { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
+                  { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+                  { name: "Django", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" },
+                  { name: "Spring Boot", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" },
+                  { name: "MySQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" },
+                  { name: "SQLite", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" },
+                  { name: "Supabase", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" },
+                  { name: "Docker", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
+                  { name: "GitHub", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" },
+                  { name: "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
+                  { name: "Xcode", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" },
+                  { name: "Pandas", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" },
+                  { name: "NumPy", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" },
+                  { name: "Tailwind CSS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" },
+                  { name: "HTML5", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
+                  { name: "CSS3", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
+                  { name: "Postman", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" },
+                  { name: "VS Code", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" },
+                ].map((tech, index) => (
                   <div
                     key={index}
-                    className="relative group bg-[#0A0A0F]/80 backdrop-blur-xl border border-blue-500/20 px-8 py-4 rounded-full text-blue-50 font-mono text-sm tracking-widest uppercase transition-all duration-500 hover:-translate-y-1 hover:border-blue-400/60 hover:bg-blue-900/20 hover:shadow-[0_0_30px_rgba(59,130,246,0.4)] hover:text-blue-200 overflow-hidden cursor-default"
+                    className="relative group bg-[#0A0A0F]/80 backdrop-blur-xl border border-blue-500/20 px-6 py-4 rounded-full text-blue-50 font-mono text-sm tracking-widest uppercase transition-all duration-500 hover:-translate-y-1 hover:border-blue-400/60 hover:bg-blue-900/20 hover:shadow-[0_0_30px_rgba(59,130,246,0.4)] hover:text-blue-200 overflow-hidden cursor-default inline-flex items-center gap-3 w-fit shrink-0"
                   >
                     {/* Hover light sweep effect */}
                     <div className="absolute inset-0 bg-gradient-to-r from-transparent via-blue-400/20 to-transparent -translate-x-[150%] group-hover:translate-x-[150%] transition-transform duration-1000 ease-out" />
                     
-                    <span className="relative z-10 flex items-center gap-3">
-                      {/* Pulsing indicator */}
-                      <span className="w-1.5 h-1.5 rounded-full bg-blue-500 shadow-[0_0_10px_#3b82f6] group-hover:animate-ping" />
-                      {skill}
-                    </span>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={tech.icon}
+                      alt={tech.name}
+                      width={28}
+                      height={28}
+                      className="relative z-10 w-7 h-7 object-contain flex-shrink-0"
+                    />
+                    <span className="relative z-10">{tech.name}</span>
                   </div>
                 ))}
               </div>
