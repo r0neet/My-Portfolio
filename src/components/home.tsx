@@ -259,7 +259,7 @@ const HomePage = () => {
               Ah, the resume. The mythical one-pager that attempts to distill years of caffeine-fueled coding, late-night debugging, and triumphant deployments into a few bullet points. 
             </p>
             <p>
-              Inside this delightfully yellow folder lies a carefully curated list of my finest professional achievements. Feel free to download, scrutinize, and marvel at my journey. And if you happen to spot a typo... just know it's a highly sophisticated, avant-garde design choice.
+              Inside this delightfully yellow folder lies a carefully curated list of my finest professional achievements. Feel free to download, scrutinize, and marvel at my journey. And if you happen to spot a typo... just know it&apos;s a highly sophisticated, avant-garde design choice.
             </p>
           </div>
         </div>
@@ -298,7 +298,7 @@ const HomePage = () => {
         <div className="relative flex overflow-x-hidden">
           <div className="py-6 md:py-12 animate-marquee whitespace-nowrap flex gap-8 [will-change:transform]">
             {[...Array(2)].map((_, i) => (
-              <div key={i} className="flex gap-8 px-4">
+              <div key={i} className="flex gap-8 px-4 shrink-0">
                 {[
                   { name: "Swift", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" },
                   { name: "SwiftUI", icon: "https://developer.apple.com/assets/elements/icons/swiftui/swiftui-96x96_2x.png" },
