@@ -13,19 +13,19 @@ export function CarouselDemo() {
   const slideData = [
     {
       title: "SEE ANDAMANS",
-      button: "Explore Component",
+      button: "Visit Site",
       src: "/anda.webp",
       link: "https://see-andamans.vercel.app/",
     },
     {
       title: "CORE 9",
-      button: "Explore Component",
+      button: "Visit Live Site",
       src: "/core.webp",
-      link: "https://project-core-9.vercel.app/",
+      link: "https://www.core9luxury.com/",
     },
     {
       title: "INDIAN NAVY",
-      button: "Explore Component",
+      button: "Classified",
       src: "/navy.webp",
       onClick: () => alert("Sorry, Content is Classified as per my Contract"),
     },

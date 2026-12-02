@@ -46,7 +46,7 @@ const entries: Entry[] = [
     org: "Freelance · Remote",
     kind: "work",
     points: [
-      "Core 9 Luxury Gym — full-stack app with React, Django REST API and SQLite.",
+      "Core 9 Luxury Gym — full-stack app with React, Django REST API and SQLite, live at core9luxury.com.",
       "See Andaman — tourism and ferry-booking site in React.",
     ],
   },
