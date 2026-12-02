@@ -39,3 +39,31 @@ body {
 .card {
   min-height: 300px;
 }
+/* Dots travelling along the research pipeline arrows */
+@keyframes flow-x {
+  from { left: 0%; opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  to { left: 100%; opacity: 0; }
+}
+@keyframes flow-y {
+  from { top: 0%; opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  to { top: 100%; opacity: 0; }
+}
+
+/* New rows in the live-tracking event stream */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Bubbles in the scuba tile */
+@keyframes bubble-rise {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  10% { opacity: 1; }
+  50% { transform: translateY(-110px) translateX(6px); }
+  90% { opacity: 0.8; }
+  100% { transform: translateY(-220px) translateX(-4px); opacity: 0; }
+}

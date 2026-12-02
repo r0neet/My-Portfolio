@@ -9,8 +9,8 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'My portfolio',
-  description: 'Roneet Bala',
+  title: 'Roneet Bala — Data Engineer',
+  description: 'Roneet Bala (OMI) — data engineer and full-stack builder. Kafka, PostgreSQL, Neo4j, Django, React.',
 }
 
 export default function RootLayout({
