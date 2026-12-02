@@ -58,3 +58,12 @@ body {
   from { opacity: 0; transform: translateY(-4px); }
   to { opacity: 1; transform: none; }
 }
+
+/* Bubbles in the scuba tile */
+@keyframes bubble-rise {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  10% { opacity: 1; }
+  50% { transform: translateY(-110px) translateX(6px); }
+  90% { opacity: 0.8; }
+  100% { transform: translateY(-220px) translateX(-4px); opacity: 0; }
+}

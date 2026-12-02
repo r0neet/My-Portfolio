@@ -68,6 +68,7 @@ const COMMANDS: Record<string, () => ReactNode> = {
     <div className="space-y-0.5">
       <div>🦸 Marvel &mdash; will happily debate the MCU timeline</div>
       <div>₿ Bitcoin &amp; the stock market &mdash; which is how a spoofing-detection paper happened</div>
+      <div>🤿 Scuba diving &mdash; the only place with no notifications</div>
       <div>📷 Photography &mdash; beginner, very enthusiastic</div>
     </div>
   ),

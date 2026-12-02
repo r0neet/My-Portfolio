@@ -126,6 +126,36 @@ export default function BeyondCode() {
               <li className="flex gap-3"><span className="text-gray-600 font-mono">03</span> Building event-driven things with Kafka &amp; Redis</li>
             </ul>
           </div>
+
+          {/* Scuba diving */}
+          <div className={`${tile} md:col-span-4 min-h-[200px] bg-gradient-to-b from-[#06263a] via-[#041a2a] to-[#020b14] border-cyan-400/10 flex flex-col md:flex-row md:items-end justify-between gap-6`}>
+            {/* light rays from the surface */}
+            <div className="absolute inset-0 bg-[repeating-linear-gradient(100deg,rgba(125,211,252,0.06)_0px,rgba(125,211,252,0.06)_40px,transparent_40px,transparent_110px)] [mask-image:linear-gradient(to_bottom,#000,transparent_75%)] pointer-events-none" />
+            {/* rising bubbles */}
+            {[
+              { left: "34%", size: 10, dur: "6s", delay: "0s" },
+              { left: "40%", size: 6, dur: "4.5s", delay: "1.2s" },
+              { left: "46%", size: 14, dur: "7s", delay: "0.6s" },
+              { left: "52%", size: 8, dur: "5s", delay: "2s" },
+              { left: "57%", size: 5, dur: "4s", delay: "0.3s" },
+            ].map((b, i) => (
+              <span
+                key={i}
+                className="absolute bottom-0 rounded-full border border-cyan-200/40 bg-cyan-100/10 animate-[bubble-rise_linear_infinite] pointer-events-none"
+                style={{ left: b.left, width: b.size, height: b.size, animationDuration: b.dur, animationDelay: b.delay }}
+              />
+            ))}
+
+            <div className="relative z-10">
+              <div className="text-[10px] font-mono uppercase tracking-[0.25em] text-cyan-300/80 mb-2">Underwater</div>
+              <h3 className="text-3xl md:text-5xl font-black tracking-tighter text-white">
+                Scuba <span className="font-serif italic font-light tracking-normal">diving</span>
+              </h3>
+            </div>
+            <p className="relative z-10 text-sm md:text-base text-cyan-100/70 max-w-md md:text-right">
+              My favourite way to log off. No notifications, no dashboards &mdash; just bubbles, fish and very slow breathing.
+            </p>
+          </div>
         </div>
       </div>
     </section>

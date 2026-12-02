@@ -225,7 +225,8 @@ const HomePage = () => {
                 Hi, I&apos;m Roneet Bala aka OMI &mdash; a data engineer who started out building web apps and never stopped.
                 These days I&apos;m pursuing an M.Tech in Data Engineering at SRM, streaming events through Kafka and arguing with
                 query planners in PostgreSQL and Neo4j. Beyond the code, I&apos;m a big fan of Marvel, Bitcoin and the stock
-                market &mdash; which is exactly how a research paper on spoofing detection happened. Let&apos;s connect!
+                market &mdash; which is exactly how a research paper on spoofing detection happened &mdash; and you&apos;ll
+                find me scuba diving whenever I can get underwater. Let&apos;s connect!
               </p>
             </div>
             
