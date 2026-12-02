@@ -9,6 +9,8 @@ import TypedRoles from './typed-roles';
 import TerminalAbout from './terminal-about';
 import BeyondCode from './beyond-code';
 import LiveTrackingDemo from './live-tracking-demo';
+import GullackDemo from './gullack-demo';
+import ClientWork from './client-work';
 import { CometCard } from "@/components/ui/comet-card";
 import { Cover } from "@/components/ui/cover";
 import { ImagesBadge } from "@/components/ui/images-badge";
@@ -69,11 +71,6 @@ const HomePage = () => {
 
   // Projects without an image get a generated "stack" cover instead
   const projects: Project[] = [
-    {
-      title: "Gullack — FinTech App",
-      description: "Full-stack fintech platform with a Django REST Framework backend, JWT auth and a React + TypeScript frontend.",
-      tags: ["Django REST", "React", "TypeScript", "Tailwind"],
-    },
     {
       title: "TikTok Claims Classifier",
       description: "A predictive model that can determine whether a video contains a claim or offers an opinion.",
@@ -291,12 +288,14 @@ const HomePage = () => {
               </a>
             </div>
 
+            <ClientWork />
+
             <div className="relative z-10 mb-2 mt-auto">
               <h3 className="text-2xl md:text-3xl font-black mb-4 tracking-tighter uppercase font-[family-name:var(--font-display)] text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">
                 See Andaman
               </h3>
               <p className="text-gray-400 text-xs md:text-sm leading-relaxed mb-6">
-                A tourism and ferry-booking website I built in React for a travel business in the Andaman Islands &mdash; one of my freelance builds alongside the Core 9 Luxury Gym platform.
+                A tourism and ferry-booking website I built in React for a travel business in the Andaman Islands &mdash; another of my freelance builds.
               </p>
               
               <div className="w-full h-48 md:h-56 rounded-xl bg-zinc-800 overflow-hidden border border-white/10 relative group-hover:border-white/20 transition-colors shadow-inner">
@@ -641,6 +640,7 @@ const HomePage = () => {
             Projects
           </h2>
           <LiveTrackingDemo />
+          <GullackDemo />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {projects.map((project, index) => (
               <CometCard key={index}>
